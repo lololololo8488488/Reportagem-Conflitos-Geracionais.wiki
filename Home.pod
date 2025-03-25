@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conflitos Geracionais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Conflitos Geracionais: Choque de Ideias Entre as Gerações</h1>
+        <p class="autor">Por <strong>Anna Laura</strong> | <span id="25/03/25"></span></p>
+    </header>
+
+    <section class="content">
+        <img src="https://source.unsplash.com/800x400/?people,discussion" alt="Imagem de debate entre gerações">
+
+        <p><strong>Nos últimos anos, as diferenças entre as gerações têm se tornado mais evidentes, criando desafios no ambiente familiar, no trabalho e na sociedade.</strong></p>
+        
+        <h2>O Que São Conflitos Geracionais?</h2>
+        <p>Conflitos geracionais surgem quando pessoas de diferentes idades discordam sobre valores e comportamentos. Segundo especialistas, essas diferenças são normais e refletem mudanças culturais e tecnológicas.</p>
+
+        <h2>Causas das Divergências</h2>
+        <ul>
+            <li><strong>Tecnologia:</strong> Jovens estão sempre conectados, enquanto os mais velhos podem ter dificuldades com novas ferramentas.</li>
+            <li><strong>Valores e Comportamentos:</strong> As gerações mais antigas prezam por estabilidade, enquanto os mais novos buscam flexibilidade.</li>
+            <li><strong>Trabalho e Educação:</strong> Métodos tradicionais entram em conflito com novas formas de aprendizado.</li>
+        </ul>
+
+        <h2>Impacto na Sociedade</h2>
+        <p>Esses conflitos geram desafios na convivência, tanto dentro de casa quanto no mercado de trabalho. Segundo o IBGE, <span class="destaque">73% dos brasileiros já vivenciaram algum tipo de conflito geracional.</span></p>
+
+        <h2>Como Resolver?</h2>
+        <p>Especialistas indicam que o respeito e a troca de conhecimento são essenciais para reduzir conflitos. Algumas estratégias incluem:</p>
+        <ul>
+            <li>Incentivar o diálogo entre gerações</li>
+            <li>Valorizar a experiência dos mais velhos e a inovação dos mais novos</li>
+            <li>Usar a tecnologia como ferramenta de aproximação</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Reportagem sobre Conflitos Geracionais</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
